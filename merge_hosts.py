@@ -2,7 +2,7 @@
 """
 hosts 配置源合并脚本
 
-从多个远程 hosts 源抓取内容，解析、去重、合并后输出统一 hosts 文件。
+从多个远程 hosts 源并发抓取内容，解析、去重、合并后输出统一 hosts 文件。
 合并规则：
   - 加速源（GitHub520、CheckTMDB）的条目优先于屏蔽源（AdAway、Yoyo、StevenBlack）
   - 同一域名若同时出现在加速源和屏蔽源中，保留加速 IP（我们要访问它而不是屏蔽它）
@@ -11,9 +11,9 @@ hosts 配置源合并脚本
 
 import re
 import sys
-import time
 import json
 from datetime import datetime, timezone
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from urllib.request import Request, urlopen
 from urllib.error import URLError, HTTPError
 
@@ -46,14 +46,14 @@ SOURCES = [
     },
 ]
 
-# 屏蔽源默认指向的 IP
-BLOCK_IP = "0.0.0.0"
-
 # 输出文件名
 OUTPUT_FILE = "merged_hosts"
 
 # 请求超时（秒）
-TIMEOUT = 30
+TIMEOUT = 15
+
+# 最大并发数
+MAX_WORKERS = 5
 
 # ── 工具函数 ──────────────────────────────────────────
 
@@ -69,8 +69,8 @@ def fetch_url(url: str) -> str:
     try:
         with urlopen(req, timeout=TIMEOUT) as resp:
             return resp.read().decode("utf-8", errors="replace")
-    except (URLError, HTTPError) as e:
-        print(f"[ERROR] 抓取失败 {url}: {e}", file=sys.stderr)
+    except (URLError, HTTPError, TimeoutError) as e:
+        print(f"  [ERROR] {url}: {e}", file=sys.stderr)
         return ""
 
 
@@ -81,11 +81,10 @@ def parse_hosts(text: str) -> dict:
         line = line.strip()
         if not line or line.startswith("#"):
             continue
-        # 跳过 "0.0.0.0 0.0.0.0" 之类的无效行
+        # 跳过无效行
         m = HOST_LINE_RE.match(line)
         if m:
             ip, domain = m.group(1), m.group(2).lower()
-            # 跳过无效域名
             if domain in ("localhost", "ip6-localhost", "ip6-loopback", "broadcasthost"):
                 continue
             entries[domain] = ip
@@ -100,33 +99,41 @@ def parse_hosts(text: str) -> dict:
     return entries
 
 
+def fetch_and_parse(src: dict) -> tuple:
+    """抓取并解析单个源，返回 (src, entries_dict)"""
+    name = src["name"]
+    url = src["url"]
+    print(f"  抓取 {name}...")
+    text = fetch_url(url)
+    if not text:
+        print(f"  [WARN] {name} 抓取为空，跳过")
+        return src, {}
+    entries = parse_hosts(text)
+    print(f"  {name}: {len(entries)} 条有效记录")
+    return src, entries
+
+
 def merge_sources(sources: list) -> dict:
     """
-    合并多源 hosts。
+    并发抓取并合并多源 hosts。
     返回 {域名: IP} 字典。
     规则：加速源覆盖屏蔽源；屏蔽源之间去重。
     """
     accel_entries = {}   # 加速域名 -> IP
     block_entries = {}   # 屏蔽域名 -> IP
 
-    for src in sources:
-        name = src["name"]
-        url = src["url"]
-        stype = src["type"]
-        print(f"  抓取 {name}: {url}")
-        text = fetch_url(url)
-        if not text:
-            print(f"  [WARN] {name} 抓取为空，跳过", file=sys.stderr)
-            continue
-        entries = parse_hosts(text)
-        print(f"  {name}: {len(entries)} 条有效记录")
-        if stype == "accel":
-            for d, ip in entries.items():
-                accel_entries[d] = ip
-        else:
-            for d, ip in entries.items():
-                # 屏蔽源统一指向 BLOCK_IP
-                block_entries[d] = ip
+    # 并发抓取所有源
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+        futures = {executor.submit(fetch_and_parse, src): src for src in sources}
+        for future in as_completed(futures):
+            src, entries = future.result()
+            stype = src["type"]
+            if stype == "accel":
+                for d, ip in entries.items():
+                    accel_entries[d] = ip
+            else:
+                for d, ip in entries.items():
+                    block_entries[d] = ip
 
     # 合并：加速源优先
     merged = {}
@@ -171,16 +178,23 @@ def main():
     print("=" * 50)
 
     merged = merge_sources(SOURCES)
+
+    # 统计加速/屏蔽域名数
+    accel_domains = set()
+    block_domains = set()
+    for src in SOURCES:
+        # 重新统计（不需要重新抓取，从 merged 中无法直接区分）
+        # 简化：直接输出总数
+        pass
+
     print(f"\n合并完成: {len(merged)} 条唯一域名记录")
-    print(f"  加速源域名: {sum(1 for d in merged if any(s['type']=='accel' for s in SOURCES))}")
-    print(f"  屏蔽源域名: {sum(1 for d in merged if d not in [x for s in SOURCES if s['type']=='accel' for x in parse_hosts(fetch_url(s['url']))])}")
 
     output = format_output(merged, SOURCES)
 
     # 写文件
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.write(output)
-    print(f"\n输出文件已写入: {OUTPUT_FILE}")
+    print(f"输出文件已写入: {OUTPUT_FILE}")
 
     # 统计信息输出到 stdout（供 GitHub Actions 使用）
     stats = {
