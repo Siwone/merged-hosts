@@ -1,6 +1,6 @@
 # ============================================================
 # 合并 Hosts 文件
-# 生成时间: 2026-12-18 07:45:13 UTC
+# 生成时间: 2026-12-19 07:28:42 UTC
 # 生成方式: merge_hosts.py (GitHub Actions)
 # 源:
 #   - [accel] GitHub520: https://raw.hellogithub.com/hosts
@@ -7497,7 +7497,7 @@
 0.0.0.0  alise.pl
 0.0.0.0  alist.unitedblades.co.jp
 0.0.0.0  alive-ua.com
-140.82.112.25  alive.github.com
+140.82.112.26  alive.github.com
 0.0.0.0  alive.us.intellitxt.com
 0.0.0.0  alizedusud.free.fr
 0.0.0.0  aljamaa.fr
@@ -7893,7 +7893,7 @@
 127.0.0.1  ampmetrics.techcrunch.com
 0.0.0.0  ampower.me
 127.0.0.1  amprtc.media.net
-127.0.0.1  ampscamp.net
+0.0.0.0  ampscamp.net
 0.0.0.0  amptrack.dailymail.co.uk
 0.0.0.0  amputscocu.casa
 0.0.0.0  amrexai-bot.com
@@ -8295,7 +8295,7 @@
 127.0.0.1  analytics.ziftsolutions.com
 0.0.0.0  analytics.zim.vn
 0.0.0.0  analyticsapi.bsbportal.com
-127.0.0.1  analyticsapi.happypancake.net
+0.0.0.0  analyticsapi.happypancake.net
 0.0.0.0  analyticsengine.s3.amazonaws.com
 0.0.0.0  analyticsnew.overwolf.com
 0.0.0.0  analyticsresults.bildungsforum.datev.de
@@ -8852,7 +8852,7 @@
 127.0.0.1  api.idio.co
 127.0.0.1  api.immomo.com
 127.0.0.1  api.indicative.com
-140.82.112.22  api.individual.githubcopilot.com
+140.82.112.21  api.individual.githubcopilot.com
 127.0.0.1  api.infinario.com
 127.0.0.1  api.intellimize.co
 127.0.0.1  api.intensifier.de
@@ -8995,10 +8995,10 @@
 127.0.0.1  api.tapstream.com
 127.0.0.1  api.target2sell.com
 127.0.0.1  api.theadex.com
-18.238.238.127  api.themoviedb.org
-52.85.138.81  api.thetvdb.com
+3.170.19.104  api.themoviedb.org
+3.170.35.80  api.thetvdb.com
 0.0.0.0  api.tjme.io
-143.204.160.10  api.tmdb.org
+13.227.65.62  api.tmdb.org
 0.0.0.0  api.trackuity.com
 104.20.13.80  api.trakt.tv
 0.0.0.0  api.treasuredata.com
@@ -10307,7 +10307,7 @@
 127.0.0.1  auth.follow-apps.com
 0.0.0.0  auth.livejasmin.com
 127.0.0.1  auth.split.io
-99.86.101.43  auth.themoviedb.org
+3.170.3.12  auth.themoviedb.org
 0.0.0.0  auth0.vernovls.com
 0.0.0.0  auth2.cityads.com
 0.0.0.0  auth24-6995460641.shop
@@ -10387,13 +10387,13 @@
 0.0.0.0  avapro.digital
 0.0.0.0  avast-downloads.com
 0.0.0.0  avatar.supearou.in
-185.199.109.133  avatars.githubusercontent.com
-185.199.109.133  avatars0.githubusercontent.com
-185.199.109.133  avatars1.githubusercontent.com
-185.199.109.133  avatars2.githubusercontent.com
-185.199.109.133  avatars3.githubusercontent.com
-185.199.109.133  avatars4.githubusercontent.com
-185.199.109.133  avatars5.githubusercontent.com
+185.199.108.133  avatars.githubusercontent.com
+185.199.108.133  avatars0.githubusercontent.com
+185.199.108.133  avatars1.githubusercontent.com
+185.199.108.133  avatars2.githubusercontent.com
+185.199.108.133  avatars3.githubusercontent.com
+185.199.108.133  avatars4.githubusercontent.com
+185.199.108.133  avatars5.githubusercontent.com
 0.0.0.0  avaya.com.102.122.2o7.net
 0.0.0.0  avazudsp.net
 127.0.0.1  avazunativeads.com
@@ -13934,7 +13934,7 @@
 0.0.0.0  camelie.pl
 0.0.0.0  camgeil.com
 0.0.0.0  camiltontrade.pro
-185.199.109.133  camo.githubusercontent.com
+185.199.108.133  camo.githubusercontent.com
 0.0.0.0  campaign.ad-brix.com
 127.0.0.1  campaign.adobe.com
 127.0.0.1  campaign.bharatmatrimony.com
@@ -15107,7 +15107,7 @@
 0.0.0.0  centersession.com
 0.0.0.0  centertrk.com
 0.0.0.0  centivoia.digital
-140.82.113.22  central.github.com
+140.82.114.21  central.github.com
 0.0.0.0  central.iprom.net
 0.0.0.0  central1creditunion.112.2o7.net
 127.0.0.1  centralads.simpli.fi
@@ -16125,7 +16125,7 @@
 0.0.0.0  cloud-future-dev.buzz
 0.0.0.0  cloud-observer.ip-label.net
 127.0.0.1  cloud-us.analytics-egain.com
-185.199.109.133  cloud.githubusercontent.com
+185.199.108.133  cloud.githubusercontent.com
 127.0.0.1  cloud.ogury.io
 127.0.0.1  cloud.xdrig.com
 0.0.0.0  cloudads.net
@@ -16501,7 +16501,7 @@
 0.0.0.0  collector.deepmetrix.com
 127.0.0.1  collector.doordash.com
 127.0.0.1  collector.effectivemeasure.net
-140.82.114.21  collector.github.com
+140.82.112.21  collector.github.com
 0.0.0.0  collector.githubapp.com
 0.0.0.0  collector.hpn.cliqz.com
 127.0.0.1  collector.leaddyno.com
@@ -16657,7 +16657,7 @@
 0.0.0.0  compolice.com
 0.0.0.0  compolice.net
 0.0.0.0  compositefarming.com
-0.0.0.0  comprabanner.it
+127.0.0.1  comprabanner.it
 0.0.0.0  comprafacil.com.br
 0.0.0.0  comptallary.com
 0.0.0.0  comptallary.online
@@ -17349,7 +17349,7 @@
 0.0.0.0  covergt.com
 0.0.0.0  covevermothal.store
 0.0.0.0  covidboxtest.com
-127.0.0.1  cowbelltime.com
+0.0.0.0  cowbelltime.com
 0.0.0.0  cowboy.contextuads.com
 0.0.0.0  cowcotland.fr.intellitxt.com
 127.0.0.1  cox.deliveryengine.adswizz.com
@@ -18977,7 +18977,7 @@
 0.0.0.0  desk.opt.fimserve.com
 0.0.0.0  deskpins.com
 0.0.0.0  deskpulseai.com
-185.199.109.133  desktop.githubusercontent.com
+185.199.108.133  desktop.githubusercontent.com
 0.0.0.0  dessedigre.casa
 0.0.0.0  dessove.com
 0.0.0.0  dest.modestsunf.com
@@ -20406,7 +20406,7 @@
 0.0.0.0  dopesnow-sale.store
 0.0.0.0  dopesnowsale.com
 0.0.0.0  dopestore.pl
-127.0.0.1  doqpm.click
+0.0.0.0  doqpm.click
 0.0.0.0  doracapitex.shop
 0.0.0.0  doradofondanza.store
 0.0.0.0  doradofondia.store
@@ -21397,7 +21397,7 @@
 0.0.0.0  eduapi.contrivermate.com
 0.0.0.0  eduardorodrigues.adv.br
 0.0.0.0  education-securiter-routiere.fr
-140.82.112.21  education.github.com
+140.82.112.22  education.github.com
 0.0.0.0  educationmanagementl.tt.omtrdc.net
 0.0.0.0  educationmanagementllc.112.2o7.net
 0.0.0.0  edurgardinot.info
@@ -22991,7 +22991,7 @@
 0.0.0.0  famisrinde.casa
 0.0.0.0  famvir.1.p2l.info
 0.0.0.0  famwillems.nl
-104.26.13.126  fanart.tv
+172.67.74.146  fanart.tv
 0.0.0.0  fanatics.112.2o7.net
 0.0.0.0  fancrew.jp
 127.0.0.1  fandangollc.demdex.net
@@ -23113,7 +23113,7 @@
 0.0.0.0  fauveplacect.store
 127.0.0.1  fave.co
 0.0.0.0  favicon.com
-185.199.109.133  favicons.githubusercontent.com
+185.199.108.133  favicons.githubusercontent.com
 0.0.0.0  favolsoign.store
 127.0.0.1  faxcoupons.com
 0.0.0.0  fay5lk.animetrafficnet.pics
@@ -23514,7 +23514,7 @@
 0.0.0.0  files.brothersoft.com
 0.0.0.0  files.dsnetwb.com
 0.0.0.0  files.tailsweep.com
-52.84.158.64  files.tmdb.org
+3.170.42.44  files.tmdb.org
 0.0.0.0  files.ukr.net.ssl2.in
 0.0.0.0  files10th6ewdb1imwx90u3udztes8hlv6dm8jt.jpo7ttak9k0n.workers.dev
 0.0.0.0  filesdock.com
@@ -25555,24 +25555,24 @@
 0.0.0.0  girls-chat.tv
 0.0.0.0  girlsaskguys.us.intellitxt.com
 0.0.0.0  girlstofap.ga
-20.6.7.17  gist.github.com
+20.205.243.166  gist.github.com
 0.0.0.0  git-hub.co
 0.0.0.0  git.younetmedia.com
 0.0.0.0  githb.co
-16.15.183.34  github-cloud.s3.amazonaws.com
-52.216.39.18  github-com.s3.amazonaws.com
-52.216.56.122  github-production-release-asset-2e65be.s3.amazonaws.com
-52.216.56.122  github-production-repository-file-5c1aeb.s3.amazonaws.com
-54.231.138.194  github-production-user-asset-6210df.s3.amazonaws.com
+52.216.200.134  github-cloud.s3.amazonaws.com
+16.182.42.26  github-com.s3.amazonaws.com
+52.217.168.122  github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.237.3  github-production-repository-file-5c1aeb.s3.amazonaws.com
+52.217.142.82  github-production-user-asset-6210df.s3.amazonaws.com
 185.199.110.105  github.blog
-20.247.166.64  github.com
+20.6.7.17  github.com
 0.0.0.0  github.com.cnpmjs.org
-140.82.114.18  github.community
-185.199.109.215  github.githubassets.com
-146.75.45.194  github.global.ssl.fastly.net
-185.199.108.153  github.io
-185.199.109.133  github.map.fastly.net
-185.199.108.153  githubstatus.com
+140.82.112.18  github.community
+185.199.110.215  github.githubassets.com
+151.101.65.194  github.global.ssl.fastly.net
+185.199.111.153  github.io
+185.199.108.133  github.map.fastly.net
+185.199.111.153  githubstatus.com
 0.0.0.0  gitroaz.space
 0.0.0.0  giudasacru.store
 0.0.0.0  giulli.fr
@@ -27797,7 +27797,7 @@
 0.0.0.0  ia-cuantica.online
 0.0.0.0  ia.5.p2l.info
 127.0.0.1  ia.iinfo.cz
-23.53.122.149  ia.media-imdb.com
+151.101.1.16  ia.media-imdb.com
 0.0.0.0  ia.spinbox.net
 0.0.0.0  ia1.7search.com
 127.0.0.1  iab-imp-gateway.supersonicads.com
@@ -27929,7 +27929,7 @@
 0.0.0.0  icrystalnchur.top
 0.0.0.0  ics.hitbox.com
 0.0.0.0  icydk.us.intellitxt.com
-127.0.0.1  icywinter.com
+0.0.0.0  icywinter.com
 0.0.0.0  id-cdn.effectivemeasure.net
 0.0.0.0  id-cjfg8hf6z.rest
 127.0.0.1  id-gmtdmp.mookie1.com
@@ -28166,7 +28166,7 @@
 127.0.0.1  image.richrelevance.com
 0.0.0.0  image.smart-c.jp
 0.0.0.0  image.static.adflex.vn
-143.244.49.179  image.tmdb.org
+152.233.22.99  image.tmdb.org
 0.0.0.0  image1.cecash.com
 127.0.0.1  image2.pubmatic.com
 127.0.0.1  image3.pubmatic.com
@@ -28215,7 +28215,7 @@
 0.0.0.0  images.e-mailcom.co.uk
 0.0.0.0  images.edgeads.org
 0.0.0.0  images.emb-api.com
-172.67.74.146  images.fanart.tv
+104.26.12.126  images.fanart.tv
 0.0.0.0  images.flygame.io
 0.0.0.0  images.hitwise.co.uk
 0.0.0.0  images.host.bannerflow.com
@@ -28242,7 +28242,7 @@
 127.0.0.1  images.startappservice.com
 0.0.0.0  images.steamray.com
 127.0.0.1  images.taboola.com
-169.150.249.165  images.tmdb.org
+152.233.22.99  images.tmdb.org
 0.0.0.0  images.trafficmp.com
 0.0.0.0  images.twnmm.com
 127.0.0.1  images.viglink.com
@@ -28286,7 +28286,7 @@
 0.0.0.0  imces.dfw1.vip.inmobi.com
 127.0.0.1  imces.inmobi.com
 0.0.0.0  imct.biz
-99.86.101.115  imdb-video.media-imdb.com
+13.249.30.26  imdb-video.media-imdb.com
 98.82.158.179  imdb.com
 0.0.0.0  imdns.hpplay.cn
 0.0.0.0  imeds.ero-advertising.com
@@ -28452,7 +28452,7 @@
 0.0.0.0  immediatexgenai.net
 0.0.0.0  immediatix.pro
 0.0.0.0  immediatixplatform.com
-127.0.0.1  immensehoney.com
+0.0.0.0  immensehoney.com
 0.0.0.0  immerdispr.store
 0.0.0.0  immesbacca.casa
 0.0.0.0  immiscatal.store
@@ -32241,7 +32241,7 @@ ff00::0  ip6-mcastprefix
 127.0.0.1  live-tag.bannersnack.com
 0.0.0.0  live.careplusvn.com
 127.0.0.1  live.chartboost.com
-140.82.114.25  live.github.com
+140.82.113.26  live.github.com
 127.0.0.1  live.hyprmx.com
 0.0.0.0  live.monitus.net
 0.0.0.0  live.rads.msn.com
@@ -34238,7 +34238,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  media.fc2.com
 0.0.0.0  media.foundry42.com
 127.0.0.1  media.funpic.de
-185.199.109.133  media.githubusercontent.com
+185.199.108.133  media.githubusercontent.com
 127.0.0.1  media.go2speed.org
 0.0.0.0  media.gssp.asia
 127.0.0.1  media.innity.net
@@ -36866,6 +36866,7 @@ ff00::0  ip6-mcastprefix
 127.0.0.1  newre-conversions.clickmeter.com
 0.0.0.0  news-37876-mshome.com
 0.0.0.0  news-389767-mshome.com
+127.0.0.1  news-bobeho.com
 127.0.0.1  news-cdn.site
 0.0.0.0  news-com-au-finance-australian.online
 0.0.0.0  news-com-au-finance.online
@@ -38089,7 +38090,7 @@ ff00::0  ip6-mcastprefix
 127.0.0.1  objecthero.com
 0.0.0.0  objects.abcvisiteurs.com
 0.0.0.0  objects.designbloxlive.com
-185.199.109.133  objects.githubusercontent.com
+185.199.108.133  objects.githubusercontent.com
 0.0.0.0  objects.tremormedia.com
 0.0.0.0  oblatsmozz.casa
 0.0.0.0  obligoria-fr.net
@@ -38327,7 +38328,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  offers.cloackp.com
 127.0.0.1  offers.gateway-lts450.com
 0.0.0.0  offers.impower.com
-127.0.0.1  offers.ltsc-has.com
+0.0.0.0  offers.ltsc-has.com
 0.0.0.0  offers.nordvpn.com
 0.0.0.0  offers.propellerads.com
 0.0.0.0  offers.royalvegascasino.com
@@ -39714,7 +39715,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  origin-evt.undertone.com
 0.0.0.0  origin-st-a.anthill.vn
 0.0.0.0  origin-tracking.trulia.com
-98.82.158.179  origin-www.imdb.com
+98.82.155.134  origin-www.imdb.com
 0.0.0.0  origin.chron.com
 127.0.0.1  origin.optimost.io
 0.0.0.0  orinasmagr.store
@@ -42933,7 +42934,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  privaingri.store
 0.0.0.0  privatamateure.com
 0.0.0.0  private-sportshop.fr
-185.199.109.133  private-user-images.githubusercontent.com
+185.199.108.133  private-user-images.githubusercontent.com
 127.0.0.1  privatecash.com
 0.0.0.0  privatechateau.vip
 0.0.0.0  privatecollection.top
@@ -44586,7 +44587,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  ravomelqix.shop
 0.0.0.0  ravulizio.com
 0.0.0.0  ravzuko-kelmavo-dorkani.pages.dev
-185.199.109.133  raw.githubusercontent.com
+185.199.108.133  raw.githubusercontent.com
 0.0.0.0  rawkaiskra.info
 0.0.0.0  rayicsel-tr.net
 0.0.0.0  rayicsel.xyz
@@ -46373,7 +46374,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  s.kenh14.vn
 0.0.0.0  s.liveads.jp
 127.0.0.1  s.logsss.com
-52.84.160.138  s.media-imdb.com
+18.67.62.75  s.media-imdb.com
 0.0.0.0  s.megaclick.com
 0.0.0.0  s.moatads.com
 127.0.0.1  s.moatpixel.com
@@ -46381,6 +46382,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  s.mopub.com
 0.0.0.0  s.net-public.com
 127.0.0.1  s.ntv.io
+127.0.0.1  s.ocado.com
 127.0.0.1  s.onlinharshmadia.com
 0.0.0.0  s.optnx.com
 0.0.0.0  s.oroll.com
@@ -47442,7 +47444,7 @@ ff00::0  ip6-mcastprefix
 127.0.0.1  secure.flashtalking.com.edgekey.net
 127.0.0.1  secure.gooddata.com
 0.0.0.0  secure.ifbyphone.com
-52.84.160.138  secure.imdb.com
+18.67.62.75  secure.imdb.com
 127.0.0.1  secure.insightexpressai.com
 127.0.0.1  secure.leadback.advertising.com
 0.0.0.0  secure.leadforensics.com
@@ -47632,7 +47634,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  sendhtml.net
 0.0.0.0  sendingurl.com
 0.0.0.0  sendingurl.net
-127.0.0.1  sendmepixel.com
+0.0.0.0  sendmepixel.com
 0.0.0.0  sendori.com
 0.0.0.0  sendralik.net
 0.0.0.0  sendspace.pl
@@ -49533,7 +49535,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  sommetpartivoire.com
 0.0.0.0  sommetplacivo.store
 0.0.0.0  sommetrentevis.net
-127.0.0.1  somniture.stuff.co.nz
+0.0.0.0  somniture.stuff.co.nz
 127.0.0.1  somoaudience.com
 0.0.0.0  sompuserve.com
 0.0.0.0  somuchrain.com
@@ -53002,7 +53004,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  themillionaireinpjs.net
 0.0.0.0  themodenaapexgpt.com
 127.0.0.1  themoneytizer.com
-3.163.175.5  themoviedb.org
+3.171.38.81  themoviedb.org
 0.0.0.0  themusicnetwork.co.uk
 0.0.0.0  thenewswire.fr
 0.0.0.0  thenordhelm-gpt.net
@@ -53062,7 +53064,7 @@ ff00::0  ip6-mcastprefix
 127.0.0.1  thetradedeskinnovidmaster582779829774.s.moatpixel.com
 127.0.0.1  thetradedeskv275874568748.s.moatpixel.com
 127.0.0.1  thetrafficstat.net
-52.85.138.81  thetvdb.com
+3.171.75.86  thetvdb.com
 0.0.0.0  theunwired.us.intellitxt.com
 0.0.0.0  theuseful.com
 0.0.0.0  theuseful.net
@@ -53388,7 +53390,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  tm1.hoiplay.com
 0.0.0.0  tm2.r-ad.ne.jp
 0.0.0.0  tmcg.pl
-52.85.129.31  tmdb.org
+18.160.10.119  tmdb.org
 0.0.0.0  tmerisimdijital.live
 0.0.0.0  tmerisimdijital.pro
 0.0.0.0  tmgr.ccmbg.com
@@ -53997,6 +53999,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  tracker.bt.uol.com.br
 127.0.0.1  tracker.cdnbye.com
 0.0.0.0  tracker.cl1.fidelizador.com
+127.0.0.1  tracker.clawodoo.com
 0.0.0.0  tracker.clicktrade.com
 127.0.0.1  tracker.colatv88xb.cc
 0.0.0.0  tracker.consumerpackage.net
@@ -56297,7 +56300,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  us.cqcounter.com
 127.0.0.1  us.criteo.com
 127.0.0.1  us.criteo.net
-98.82.158.179  us.dd.imdb.com
+98.82.155.134  us.dd.imdb.com
 127.0.0.1  us.dev.zeronaught.com
 127.0.0.1  us.info.lgsmartad.com
 127.0.0.1  us.inmobi.koneomobiledsp.com
@@ -56339,7 +56342,7 @@ ff00::0  ip6-mcastprefix
 127.0.0.1  usedirect.adsrvr.org
 0.0.0.0  usemax.de
 0.0.0.0  usenpita.122.2o7.net
-185.199.109.133  user-images.githubusercontent.com
+185.199.108.133  user-images.githubusercontent.com
 0.0.0.0  user-myaccounts.com
 0.0.0.0  user-receive92763.com
 127.0.0.1  user-stats.rbl.ms
@@ -58592,7 +58595,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  vs.hotstar.com
 0.0.0.0  vs34.fc2ftc.top
 0.0.0.0  vsc.send.microad.jp
-150.171.110.106  vscode.dev
+150.171.110.101  vscode.dev
 0.0.0.0  vsdxght.bond
 0.0.0.0  vseobuch.ru
 0.0.0.0  vserv.mobi
@@ -72774,8 +72777,8 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  www.imbuzradio.store
 0.0.0.0  www.imcounting.com
 0.0.0.0  www.imct.biz
-13.33.164.215  www.imdb.com
-52.84.160.138  www.imdb.to
+18.67.62.75  www.imdb.com
+18.67.62.75  www.imdb.to
 0.0.0.0  www.imeds.ero-advertising.com
 0.0.0.0  www.imetokovnik.com
 0.0.0.0  www.imiclk.com
@@ -85589,7 +85592,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  www.themesets.com
 0.0.0.0  www.themillionaireinpjs.net
 0.0.0.0  www.themodenaapexgpt.com
-3.163.175.48  www.themoviedb.org
+3.171.38.13  www.themoviedb.org
 0.0.0.0  www.thenordhelm-gpt.net
 0.0.0.0  www.thenordstern-ai.org
 0.0.0.0  www.thenordsternai.com
@@ -92111,5 +92114,5 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  zzszs.sbs
 0.0.0.0  zzz.onion.pet
 
-# 共 92099 条记录
+# 共 92102 条记录
 # ============================================================
