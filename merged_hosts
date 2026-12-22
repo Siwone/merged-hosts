@@ -1,6 +1,6 @@
 # ============================================================
 # 合并 Hosts 文件
-# 生成时间: 2026-12-21 08:25:11 UTC
+# 生成时间: 2026-12-22 08:29:41 UTC
 # 生成方式: merge_hosts.py (GitHub Actions)
 # 源:
 #   - [accel] GitHub520: https://raw.hellogithub.com/hosts
@@ -8852,7 +8852,7 @@
 127.0.0.1  api.idio.co
 127.0.0.1  api.immomo.com
 127.0.0.1  api.indicative.com
-140.82.112.22  api.individual.githubcopilot.com
+140.82.114.21  api.individual.githubcopilot.com
 127.0.0.1  api.infinario.com
 127.0.0.1  api.intellimize.co
 127.0.0.1  api.intensifier.de
@@ -8998,9 +8998,9 @@
 18.238.238.125  api.themoviedb.org
 52.85.138.81  api.thetvdb.com
 0.0.0.0  api.tjme.io
-143.204.160.25  api.tmdb.org
+143.204.160.124  api.tmdb.org
 0.0.0.0  api.trackuity.com
-104.20.13.80  api.trakt.tv
+104.20.14.80  api.trakt.tv
 0.0.0.0  api.treasuredata.com
 0.0.0.0  api.triver.jp
 0.0.0.0  api.tumra.com
@@ -16376,7 +16376,7 @@
 0.0.0.0  codeexplain.com
 0.0.0.0  codegur.com
 0.0.0.0  codeine.ourtablets.com
-20.6.7.16  codeload.github.com
+57.155.223.241  codeload.github.com
 0.0.0.0  codelogic.fr
 0.0.0.0  codeotel.com
 0.0.0.0  coderexception.com
@@ -16501,7 +16501,7 @@
 0.0.0.0  collector.deepmetrix.com
 127.0.0.1  collector.doordash.com
 127.0.0.1  collector.effectivemeasure.net
-140.82.112.21  collector.github.com
+140.82.112.22  collector.github.com
 0.0.0.0  collector.githubapp.com
 0.0.0.0  collector.hpn.cliqz.com
 127.0.0.1  collector.leaddyno.com
@@ -21397,7 +21397,7 @@
 0.0.0.0  eduapi.contrivermate.com
 0.0.0.0  eduardorodrigues.adv.br
 0.0.0.0  education-securiter-routiere.fr
-140.82.112.21  education.github.com
+140.82.112.22  education.github.com
 0.0.0.0  educationmanagementl.tt.omtrdc.net
 0.0.0.0  educationmanagementllc.112.2o7.net
 0.0.0.0  edurgardinot.info
@@ -22798,7 +22798,7 @@
 0.0.0.0  f.drops.fortunella-new.com
 0.0.0.0  f.gj555.net
 127.0.0.1  f.gm.mob.com
-151.101.129.16  f.media-amazon.com
+151.101.193.16  f.media-amazon.com
 0.0.0.0  f.monetate.net
 0.0.0.0  f.novanet.vn
 127.0.0.1  f.pie.org
@@ -22991,7 +22991,7 @@
 0.0.0.0  famisrinde.casa
 0.0.0.0  famvir.1.p2l.info
 0.0.0.0  famwillems.nl
-104.26.13.126  fanart.tv
+172.67.74.146  fanart.tv
 0.0.0.0  fanatics.112.2o7.net
 0.0.0.0  fancrew.jp
 127.0.0.1  fandangollc.demdex.net
@@ -25559,20 +25559,20 @@
 0.0.0.0  git-hub.co
 0.0.0.0  git.younetmedia.com
 0.0.0.0  githb.co
-52.216.34.2  github-cloud.s3.amazonaws.com
-52.217.167.42  github-com.s3.amazonaws.com
-54.231.166.202  github-production-release-asset-2e65be.s3.amazonaws.com
-52.217.88.72  github-production-repository-file-5c1aeb.s3.amazonaws.com
-54.231.201.186  github-production-user-asset-6210df.s3.amazonaws.com
-185.199.111.105  github.blog
-57.155.223.240  github.com
+16.15.163.173  github-cloud.s3.amazonaws.com
+16.15.252.122  github-com.s3.amazonaws.com
+54.231.136.226  github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.229.238  github-production-repository-file-5c1aeb.s3.amazonaws.com
+52.217.172.10  github-production-user-asset-6210df.s3.amazonaws.com
+185.199.110.105  github.blog
+20.205.243.166  github.com
 0.0.0.0  github.com.cnpmjs.org
-140.82.112.17  github.community
-185.199.111.215  github.githubassets.com
-140.248.165.194  github.global.ssl.fastly.net
-185.199.110.153  github.io
+140.82.112.18  github.community
+185.199.110.215  github.githubassets.com
+146.75.45.194  github.global.ssl.fastly.net
+185.199.109.153  github.io
 185.199.110.133  github.map.fastly.net
-185.199.110.153  githubstatus.com
+185.199.109.153  githubstatus.com
 0.0.0.0  gitroaz.space
 0.0.0.0  giudasacru.store
 0.0.0.0  giulli.fr
@@ -27797,7 +27797,7 @@
 0.0.0.0  ia-cuantica.online
 0.0.0.0  ia.5.p2l.info
 127.0.0.1  ia.iinfo.cz
-18.172.172.90  ia.media-imdb.com
+3.163.186.90  ia.media-imdb.com
 0.0.0.0  ia.spinbox.net
 0.0.0.0  ia1.7search.com
 127.0.0.1  iab-imp-gateway.supersonicads.com
@@ -28166,7 +28166,7 @@
 127.0.0.1  image.richrelevance.com
 0.0.0.0  image.smart-c.jp
 0.0.0.0  image.static.adflex.vn
-143.244.50.212  image.tmdb.org
+169.150.249.166  image.tmdb.org
 0.0.0.0  image1.cecash.com
 127.0.0.1  image2.pubmatic.com
 127.0.0.1  image3.pubmatic.com
@@ -28215,7 +28215,7 @@
 0.0.0.0  images.e-mailcom.co.uk
 0.0.0.0  images.edgeads.org
 0.0.0.0  images.emb-api.com
-104.26.13.126  images.fanart.tv
+172.67.74.146  images.fanart.tv
 0.0.0.0  images.flygame.io
 0.0.0.0  images.hitwise.co.uk
 0.0.0.0  images.host.bannerflow.com
@@ -28242,7 +28242,7 @@
 127.0.0.1  images.startappservice.com
 0.0.0.0  images.steamray.com
 127.0.0.1  images.taboola.com
-143.244.50.87  images.tmdb.org
+143.244.50.213  images.tmdb.org
 0.0.0.0  images.trafficmp.com
 0.0.0.0  images.twnmm.com
 127.0.0.1  images.viglink.com
@@ -28286,8 +28286,8 @@
 0.0.0.0  imces.dfw1.vip.inmobi.com
 127.0.0.1  imces.inmobi.com
 0.0.0.0  imct.biz
-99.86.101.87  imdb-video.media-imdb.com
-44.215.137.99  imdb.com
+99.86.101.129  imdb-video.media-imdb.com
+98.82.155.134  imdb.com
 0.0.0.0  imdns.hpplay.cn
 0.0.0.0  imeds.ero-advertising.com
 0.0.0.0  imeem.112.2o7.net
@@ -32241,7 +32241,7 @@ ff00::0  ip6-mcastprefix
 127.0.0.1  live-tag.bannersnack.com
 0.0.0.0  live.careplusvn.com
 127.0.0.1  live.chartboost.com
-140.82.113.26  live.github.com
+140.82.112.25  live.github.com
 127.0.0.1  live.hyprmx.com
 0.0.0.0  live.monitus.net
 0.0.0.0  live.rads.msn.com
@@ -46374,7 +46374,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  s.kenh14.vn
 0.0.0.0  s.liveads.jp
 127.0.0.1  s.logsss.com
-52.84.160.138  s.media-imdb.com
+52.84.161.224  s.media-imdb.com
 0.0.0.0  s.megaclick.com
 0.0.0.0  s.moatads.com
 127.0.0.1  s.moatpixel.com
@@ -47444,7 +47444,7 @@ ff00::0  ip6-mcastprefix
 127.0.0.1  secure.flashtalking.com.edgekey.net
 127.0.0.1  secure.gooddata.com
 0.0.0.0  secure.ifbyphone.com
-52.84.160.138  secure.imdb.com
+52.84.161.224  secure.imdb.com
 127.0.0.1  secure.insightexpressai.com
 127.0.0.1  secure.leadback.advertising.com
 0.0.0.0  secure.leadforensics.com
@@ -53004,7 +53004,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  themillionaireinpjs.net
 0.0.0.0  themodenaapexgpt.com
 127.0.0.1  themoneytizer.com
-3.163.175.48  themoviedb.org
+3.163.175.124  themoviedb.org
 0.0.0.0  themusicnetwork.co.uk
 0.0.0.0  thenewswire.fr
 0.0.0.0  thenordhelm-gpt.net
@@ -53390,7 +53390,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  tm1.hoiplay.com
 0.0.0.0  tm2.r-ad.ne.jp
 0.0.0.0  tmcg.pl
-52.85.129.98  tmdb.org
+52.85.129.92  tmdb.org
 0.0.0.0  tmerisimdijital.live
 0.0.0.0  tmerisimdijital.pro
 0.0.0.0  tmgr.ccmbg.com
@@ -56300,7 +56300,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  us.cqcounter.com
 127.0.0.1  us.criteo.com
 127.0.0.1  us.criteo.net
-44.215.137.99  us.dd.imdb.com
+98.82.158.179  us.dd.imdb.com
 127.0.0.1  us.dev.zeronaught.com
 127.0.0.1  us.info.lgsmartad.com
 127.0.0.1  us.inmobi.koneomobiledsp.com
@@ -58595,7 +58595,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  vs.hotstar.com
 0.0.0.0  vs34.fc2ftc.top
 0.0.0.0  vsc.send.microad.jp
-150.171.110.66  vscode.dev
+150.171.110.103  vscode.dev
 0.0.0.0  vsdxght.bond
 0.0.0.0  vseobuch.ru
 0.0.0.0  vserv.mobi
@@ -72777,8 +72777,8 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  www.imbuzradio.store
 0.0.0.0  www.imcounting.com
 0.0.0.0  www.imct.biz
-52.84.160.138  www.imdb.com
-52.84.160.138  www.imdb.to
+52.84.161.224  www.imdb.com
+52.84.161.224  www.imdb.to
 0.0.0.0  www.imeds.ero-advertising.com
 0.0.0.0  www.imetokovnik.com
 0.0.0.0  www.imiclk.com
@@ -85592,7 +85592,7 @@ ff00::0  ip6-mcastprefix
 0.0.0.0  www.themesets.com
 0.0.0.0  www.themillionaireinpjs.net
 0.0.0.0  www.themodenaapexgpt.com
-3.163.175.47  www.themoviedb.org
+3.163.175.48  www.themoviedb.org
 0.0.0.0  www.thenordhelm-gpt.net
 0.0.0.0  www.thenordstern-ai.org
 0.0.0.0  www.thenordsternai.com
